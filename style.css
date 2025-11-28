@@ -1,0 +1,48 @@
+/* 1. Style body: font family + font size */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+}
+
+/* 2. Style header: background color */
+header {
+  background-color: #f2f2f2;
+  padding: 10px;
+}
+
+/* 3. Style nav: background color */
+nav {
+  background-color: #ddd;
+  padding: 10px;
+}
+
+/* 4. Style main: background color + font size */
+main {
+  background-color: #fafafa;
+  font-size: 18px;
+  padding: 15px;
+}
+
+/* 5. Style footer: background color */
+footer {
+  background-color: #eee;
+  padding: 10px;
+}
+
+/* 6. Style li: display + width */
+li {
+  display: inline-block;
+  width: 150px;
+}
+
+/* 7. Style h1: alignment + font family + color */
+h1 {
+  text-align: center;
+  font-family: Georgia, serif;
+  color: darkgreen;
+}
+
+/* 8. Style p: line height */
+p {
+  line-height: 1.6;
+}
